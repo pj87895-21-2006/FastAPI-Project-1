@@ -1,4 +1,4 @@
-#Patient Management System API
+Patient Management System API
 
 A RESTful Patient Management API built using FastAPI and Pydantic to manage patient records, validate patient information, and calculate Body Mass Index (BMI) with automatic health-category classification.
 
