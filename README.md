@@ -29,15 +29,6 @@ Tech Stack
 - JSON
 - Uvicorn
 
-Project Structure
-
-Patient-Management-API/
-│
-├── main.py
-├── patients.json
-├── requirements.txt
-└── README.md
-
 Through this project, I practiced:
 
 - Building RESTful APIs using FastAPI
